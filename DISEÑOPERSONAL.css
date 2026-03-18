@@ -1,0 +1,74 @@
+@charset "utf-8";
+/* CSS Document */
+/* Fuente limpia y minimalista */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: black;
+    color: #222;
+}
+
+/* Contenedor centrado y simple */
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Foto minimalista */
+.profile-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 25px;
+}
+
+/* Títulos simples */
+h1 {
+    font-weight: 500;
+    margin-bottom: 10px;
+	color: white;
+}
+
+h2 {
+    text-align: left;
+    font-weight: 500;
+    margin-top: 40px;
+    margin-bottom: 10px;
+	color:white;
+}
+
+/* Texto descriptivo */
+.desc {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 auto 30px;
+    color: white;;
+}
+
+/* Secciones con mínimo estilo */
+.info, .skills {
+    text-align: left;
+    padding: 10px 0;
+    border-top: 1px solid #e5e5e5;
+}
+
+/* Lista simple */
+.skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills li {
+    padding: 6px 0;
+    color: white;
+}
+p{
+	color: white;
+}
+
+
